@@ -1,0 +1,25 @@
+body{
+  background-color: rgb(146, 214, 233);
+}
+.Container{
+  background-color: rgb(1, 91, 99);
+  color: white;
+  margin: 20px;
+  padding: 20px;
+  width: 200px;
+  height: 200px;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+}
+.Parent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.Container img{
+  width: 80%;
+  height: 80%;
+  border-radius: 100px;
+}
