@@ -1,0 +1,132 @@
+body{
+  background-color: #F1F5F9;
+  font-family: 'Inter', sans-serif;
+
+}
+.heading h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.parent{
+  background-color: #FFFFFF;
+  width:280px;
+  height:310px;
+  border-radius: 15px;
+}
+.top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+svg{
+  margin-top: 5px;
+  
+}
+.top img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 10px;
+  border:#ccc solid 1px;  
+
+}
+.top button{
+  margin: 10px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+  width: 80px;
+  height: 30px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+
+}
+.top button:Active{ 
+  background-color: #DBEAFE;
+  border-color: #2563EB;
+  color: #1D4ED8;
+}
+.center {
+  margin-left: 10px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;            
+}
+
+.center h3 {
+  margin: 0;          
+}
+.row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;           
+}
+
+.posted {
+  color: #64748B;    
+  font-size: 13px;
+}
+.tag-fulltime{
+  background-color: #DBEAFE;
+  color: #1D4ED8;
+  padding: 2px 5px;
+  border-radius: 4px;
+  border: none;
+}
+.tag-remote{
+  background-color: #DBEAFE;
+  color: #1D4ED8;
+  padding: 2px 5px;
+  border-radius: 4px;
+  border: none;
+}
+.divider{
+  margin-top: 60px;
+  margin-left: 10px;
+  margin-right: 10px;
+  opacity: 0.3;
+}
+.block1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.block2{
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: -15px;
+  color: #64748B;
+
+}
+.btn{
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  cursor: pointer;
+
+}
+.btn:hover {
+  background-color: #1E40AF;
+  color: #FFFFFF;
+}
+
+.card-Container{
+  display: inline-flex;
+  flex-wrap: wrap;
+  margin:10px
+}
+
